@@ -1,6 +1,8 @@
 Welcome to the armhf-debian-sd-image wiki!
 
-# cubox-i4x4
+# Cheatsheet
+
+## cubox-i4x4
 
 ```
 sudo ./make-image.sh firmware.MX6_Cubox-i.img
